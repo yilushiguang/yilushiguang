@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>医路漫漫，拾光而行 · 医路拾光</title>
+<style>
+  :root {
+    --red: #c0392b;
+    --red-dark: #a93226;
+    --ink: #2c2c2c;
+    --muted: #8a8a8a;
+    --line: #e8e2dc;
+    --paper: #fdfcfb;
+    --paper-2: #f7f3ef;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  .topbar {
+    border-top: 4px solid var(--red);
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand { font-size: 20px; letter-spacing: 4px; color: var(--red); font-weight: 600; }
+  .brand a { color: var(--red); }
+  .nav { display: flex; gap: 22px; }
+  .nav a { font-size: 14px; color: var(--muted); letter-spacing: 1px; }
+  .nav a:hover { color: var(--red); }
+
+  .article { max-width: 720px; margin: 0 auto; padding: 56px 24px 0; }
+  .article .cat {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--red);
+    letter-spacing: 2px;
+    border: 1px solid var(--red);
+    border-radius: 3px;
+    padding: 2px 8px;
+    margin-bottom: 16px;
+  }
+  .article h1 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--ink);
+    line-height: 1.4;
+    margin-bottom: 14px;
+  }
+  .article .meta {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 32px;
+    font-family: Georgia, serif;
+  }
+  .article .content { font-size: 16px; color: var(--ink); }
+  .article .content h2 {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 40px 0 16px;
+    color: var(--red);
+  }
+  .article .content p { margin-bottom: 20px; }
+  .article .content blockquote {
+    border-left: 3px solid var(--red);
+    padding: 4px 0 4px 18px;
+    margin: 24px 0;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  .comments {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  .comments-title {
+    font-size: 13px;
+    color: var(--red);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  #twikoo {
+    min-height: 200px;
+    background: var(--paper-2);
+    border: 1px dashed var(--line);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 32px;
+  }
+
+  .footer {
+    border-top: 1px solid var(--line);
+    text-align: center;
+    padding: 40px 24px 56px;
+    color: var(--muted);
+  }
+  .footer .motto { font-size: 14px; letter-spacing: 4px; color: var(--ink); margin-bottom: 10px; }
+  .footer .copyright { font-size: 12px; letter-spacing: 1px; }
+
+  @media (max-width: 640px) {
+    .article h1 { font-size: 24px; }
+    .nav { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><a href="index.html">医路拾光</a></div>
+      <nav class="nav">
+        <a href="index.html#about">关于</a>
+        <a href="index.html#columns">栏目</a>
+        <a href="index.html#posts">文章</a>
+        <a href="friends.html">友链</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="article">
+    <span class="cat">关于我</span>
+    <h1>医路漫漫，拾光而行</h1>
+    <div class="meta">2026年12月22日 · 医路拾光</div>
+
+    <div class="content">
+      <p>学医是一段很长的路。长到很多时候，日子是重复的、琐碎的，甚至有些辛苦的。</p>
+      <p>实习的时候，我常常在一天结束之后，心里堵着很多东西——一个第一次见到的病例，一位老师随口说的一句话，一本翻到一半的书，一种说不清道不明的感受。这些东西如果不记下来，过几天就散了，好像从来没有发生过。</p>
+      <p>我不想让它们散掉。所以有了这里。</p>
+
+      <h2>这里会写些什么</h2>
+      <p>第一，实习手记。医院里的日常，那些真实的、不总是光鲜的瞬间。</p>
+      <p>第二，读书札记。中医和西医，都是我一生要读的书。</p>
+      <p>第三，生活杂学。医学之外，还有很多值得琢磨的事。</p>
+
+      <h2>关于「拾光」</h2>
+      <p>「拾光」是字面的——把散落的光一点一点拾起来；也是谐音的——「时光」。我把这段时光记下来，未来的自己，会感谢今天愿意动笔的自己。</p>
+
+      <blockquote>医路漫漫，拾光而行。愿我们都不辜负这段路。</blockquote>
+    </div>
+  </article>
+
+  <section class="comments">
+    <div class="comments-title">留言</div>
+    <div id="twikoo">
+      <!-- Twikoo 评论框会加载到这里。
+           等你在腾讯云 + Vercel 部署好 Twikoo 后，
+           只需把下面这段脚本取消注释，并把 TWIKOO_ENV_ID 换成你的环境 ID：
+
+      <div id="tcomment"></div>
+      <script src="https://cdn.jsdelivr.net/npm/twikoo@1.6.41/dist/twikoo.all.min.js"></script>
+      <script>
+        twikoo.init({
+          envId: 'TWIKOO_ENV_ID',
+          el: '#tcomment',
+          lang: 'zh-CN',
+          path: window.location.pathname
+        });
+      </script>
+      -->
+      评论功能待接入 · 读者无需登录即可留言
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="motto">医路漫漫，拾光而行</div>
+    <div class="copyright">© 2026 医路拾光 · yilushiguang.com</div>
+  </footer>
+
+</body>
+</html>

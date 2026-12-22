@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>医路拾光 · 一名医学生的见闻与成长</title>
+<style>
+  :root {
+    --red: #c0392b;
+    --red-dark: #a93226;
+    --ink: #2c2c2c;
+    --muted: #8a8a8a;
+    --line: #e8e2dc;
+    --paper: #fdfcfb;
+    --paper-2: #f7f3ef;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.8;
+    letter-spacing: 0.02em;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  .topbar {
+    border-top: 4px solid var(--red);
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand {
+    font-size: 20px;
+    letter-spacing: 4px;
+    color: var(--red);
+    font-weight: 600;
+  }
+  .nav { display: flex; gap: 22px; }
+  .nav a {
+    font-size: 14px;
+    color: var(--muted);
+    letter-spacing: 1px;
+  }
+  .nav a:hover { color: var(--red); }
+
+  .hero {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: 10px;
+    color: var(--red);
+    margin-bottom: 16px;
+  }
+  .hero .subtitle {
+    font-size: 15px;
+    color: var(--muted);
+    letter-spacing: 3px;
+  }
+  .hero .tagline {
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    margin-top: 10px;
+  }
+
+  .main { max-width: 720px; margin: 0 auto; padding: 0 24px 80px; }
+
+  .about {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 40px;
+  }
+  .about .label {
+    font-size: 12px;
+    color: var(--red);
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+  }
+  .about p { font-size: 15px; color: var(--ink); }
+
+  .section-title {
+    font-size: 13px;
+    color: var(--red);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+  .col {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px 20px;
+    text-align: center;
+  }
+  .col .name {
+    font-size: 16px;
+    color: var(--ink);
+    letter-spacing: 2px;
+    font-weight: 600;
+  }
+  .col .desc {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    margin-top: 8px;
+  }
+  .col .dot {
+    width: 26px; height: 4px;
+    background: var(--red);
+    margin: 14px auto 0;
+    border-radius: 2px;
+  }
+
+  .posts { list-style: none; }
+  .posts li {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+  }
+  .posts li:last-child { border-bottom: none; }
+  .posts .date {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    white-space: nowrap;
+    font-family: Georgia, serif;
+  }
+  .posts .title {
+    font-size: 16px;
+    color: var(--ink);
+    letter-spacing: 1px;
+  }
+  .posts .title:hover { color: var(--red); }
+  .posts .cat {
+    font-size: 11px;
+    color: var(--red);
+    letter-spacing: 1px;
+    border: 1px solid var(--red);
+    border-radius: 3px;
+    padding: 1px 6px;
+    margin-left: 10px;
+    white-space: nowrap;
+  }
+
+  .footer {
+    border-top: 1px solid var(--line);
+    text-align: center;
+    padding: 40px 24px 56px;
+    color: var(--muted);
+  }
+  .footer .motto {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .footer .copyright { font-size: 12px; letter-spacing: 1px; }
+
+  @media (max-width: 640px) {
+    .hero h1 { font-size: 34px; letter-spacing: 6px; }
+    .columns { grid-template-columns: 1fr; }
+    .nav { gap: 14px; }
+    .posts li { flex-wrap: wrap; gap: 6px; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">医路拾光</div>
+      <nav class="nav">
+        <a href="#about">关于</a>
+        <a href="#columns">栏目</a>
+        <a href="#posts">文章</a>
+        <a href="friends.html">友链</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>医路拾光</h1>
+    <div class="subtitle">一名医学生的见闻与成长</div>
+    <div class="tagline">实习手记 · 读书札记 · 生活杂学</div>
+  </section>
+
+  <main class="main">
+
+    <section class="about" id="about">
+      <div class="label">关于我</div>
+      <p>在医路上慢慢走，把实习里的见闻、读过的书、想过的事，一点一点记下来。中医与西医，是我要读懂的两部书；生活，是第三部。</p>
+    </section>
+
+    <h2 class="section-title" id="columns">栏目</h2>
+    <div class="columns">
+      <div class="col">
+        <div class="name">实习手记</div>
+        <div class="desc">见闻 · 感悟</div>
+        <div class="dot"></div>
+      </div>
+      <div class="col">
+        <div class="name">读书札记</div>
+        <div class="desc">中医 · 西医</div>
+        <div class="dot"></div>
+      </div>
+      <div class="col">
+        <div class="name">生活杂学</div>
+        <div class="desc">杂感 · 通识</div>
+        <div class="dot"></div>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="posts">最近文章</h2>
+    <ul class="posts">
+      <li>
+        <span class="date">2026.12.22</span>
+        <a class="title" href="post.html">医路漫漫，拾光而行<span class="cat">关于我</span></a>
+      </li>
+      <li>
+        <span class="date">待写</span>
+        <a class="title" href="#">这里会是你下一篇实习手记<span class="cat">实习手记</span></a>
+      </li>
+      <li>
+        <span class="date">待写</span>
+        <a class="title" href="#">这里会是你下一篇读书札记<span class="cat">读书札记</span></a>
+      </li>
+    </ul>
+
+  </main>
+
+  <footer class="footer">
+    <div class="motto">医路漫漫，拾光而行</div>
+    <div class="copyright">© 2026 医路拾光 · yilushiguang.com</div>
+  </footer>
+
+</body>
+</html>
