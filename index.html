@@ -110,11 +110,18 @@
     margin-bottom: 48px;
   }
   .col {
+    display: block;
     background: var(--paper);
     border: 1px solid var(--line);
     border-radius: 12px;
     padding: 24px 20px;
     text-align: center;
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .col:hover {
+    border-color: var(--red);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(192, 57, 43, .08);
   }
   .col .name {
     font-size: 16px;
@@ -219,25 +226,29 @@
 
     <h2 class="section-title" id="columns">栏目</h2>
     <div class="columns">
-      <div class="col">
+      <a class="col" href="category-shixi.html">
         <div class="name">实习手记</div>
         <div class="desc">见闻 · 感悟</div>
         <div class="dot"></div>
-      </div>
-      <div class="col">
+      </a>
+      <a class="col" href="category-dushu.html">
         <div class="name">读书札记</div>
         <div class="desc">中医 · 西医</div>
         <div class="dot"></div>
-      </div>
-      <div class="col">
+      </a>
+      <a class="col" href="category-shenghuo.html">
         <div class="name">生活杂学</div>
         <div class="desc">杂感 · 通识</div>
         <div class="dot"></div>
-      </div>
+      </a>
     </div>
 
     <h2 class="section-title" id="posts">最近文章</h2>
     <ul class="posts">
+      <li>
+        <span class="date">2026.12.29</span>
+        <a class="title" href="shenghuo-tongzhou.html">在对比中看见自己的幸运<span class="cat">生活杂学</span></a>
+      </li>
       <li>
         <span class="date">2026.12.28</span>
         <a class="title" href="shixi-chengwei.html">在医院的沉默里，我想成为什么样的人<span class="cat">实习手记</span></a>
@@ -256,7 +267,7 @@
 
   <footer class="footer">
     <div class="motto">医路漫漫，拾光而行</div>
-    <div class="copyright">© 2026 医路拾光 · yilushiguang.com</div>
+    <div class="copyright">© 2026 医路拾光 · yilushiguang.cn</div>
   </footer>
 
 </body>
